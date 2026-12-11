@@ -8,25 +8,22 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
     <header>
-        <nav class="navbar">
-            <div class="logo">
-                Davi Falcão
-            </div>
-            <a href="#inicio" class="nav-link active">Início</a>
-            <a href="#sobre" class="nav-link">Sobre</a>
-            <a href="#projetos" class="nav-link">Projetos</a>
-            <a href="#experiencias" class="nav-link">Experiências</a>
-            <a href="#contato" class="nav-link">Contato</a>
-            <div class="botaonav">
-                <a href="#contato" class="botaolink">
-                Fale Comigo
-                </a>
-            </div>
-        </nav>
-    </header>
+    <nav class="navbar" aria-label="Principal">
+        <a href="#inicio" class="logo">Davi Falcão</a>
+        <ul class="nav-links">
+            <li><a href="#inicio" class="nav-link active" aria-current="true">Início</a></li>
+            <li><a href="#sobre" class="nav-link">Sobre</a></li>
+            <li><a href="#projetos" class="nav-link">Projetos</a></li>
+            <li><a href="#experiencias" class="nav-link">Experiências</a></li>
+            <li><a href="#certificados" class="nav-link">Certificados</a></li>
+            <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+        <a href="#contato" class="botao-nav">Fale Comigo</a>
+    </nav>
+</header>
+<main>
     <section id="inicio">
         <div class="titulo">
             <h1>Olá, eu sou Davi Falcão</h1>
@@ -38,7 +35,7 @@
                 <i class="fa-brands fa-linkedin"></i> LinkedIn</a>
             <a href="https://github.com/devdavifalcao" class="botaogithub" target="_blank" rel="noopener noreferrer">
                 <i class="fa-brands fa-github"></i> GitHub</a>
-            <a href="#" class="botaocv"></i>Baixar CV</a>
+            <a href="#" class="botaocv">Baixar CV</a>
         </div>
         <div class="imagem">
             <img src="foto.png" alt="Foto de Davi Falcão">
@@ -55,13 +52,13 @@
                 <img src="detector.png" alt="Detector de Spam">
                 <h3>Detector de Spam</h3>
                 <p>Desenvolvimento de um sistema de classificação automática de mensagens utilizando Python, Processamento de Linguagem Natural (PLN) e algoritmos de Machine Learning. Realizei o processamento de dados e treinamento do modelo com um dataset rotulado, permitindo identificar e classificar mensagens como spam ou ham por meio de uma interface web.</p>
-                <a href="https://classificacao-de-spam.vercel.app/" target="_blank"> Ver Projeto</a>
+                <a href="https://classificacao-de-spam.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ver projeto Detector de Spam">Ver Projeto</a>
             </div>
             <div class="projeto">
                 <img src="arqtech.png" alt="Arqtech">
                 <h3>Arqtech</h3>
                 <p>Desenvolvimento de uma plataforma web para arquitetos, utilizando HTML, CSS e JavaScript. Atuei na construção da interface, implementação de funcionalidades interativas e responsividade, além do armazenamento de informações com LocalStorage, proporcionando uma apresentação organizada dos projetos e uma navegação intuitiva.</p>
-                <a href="https://arqtechh.vercel.app/index.html" target="_blank"> Ver Projeto</a>
+                <a href="https://arqtechh.vercel.app/index.html" target="_blank" rel="noopener noreferrer" aria-label="Ver projeto Arqtech">Ver Projeto</a>
             </div>
             <div class="projeto">
                 <img src="calendario.png" alt="Calendário Interativo para Estímulo Cognitivo de Crianças com TEA">
@@ -75,44 +72,47 @@
         <div class="experiencias-container">
             <div class="experiencia">
                 <h3>Estágio em Suporte de TI</h3>
-                <h4>Excel Inforenglish | mai. - dez. de 2026</h4>
+                <p class="info">Excel Inforenglish | <time datetime="2026-05">mai. de 2026</time> - <time datetime="2026-12">dez. de 2026</time></p>
                 <p>Presto suporte técnico a mais de 40 alunos por semana, solucionando problemas relacionados a softwares e equipamentos, reduzindo interrupções durante as aulas. Monitoro 22 computadores do laboratório de informática, identificando falhas em equipamentos e sistemas e acompanhando necessidades de manutenção para assegurar a disponibilidade dos recursos. Gerencio o cadastro de novos alunos na plataforma institucional, configurando acessos e orientando os usuários sobre a utilização dos sistemas.</p>
             </div>
             <div class="experiencia">
                 <h3>Ciência da Computação</h3>
-                <h4>UNIFACS - Universidade Salvador | fev. de 2024 - dez. de 2027</h4>
+                <p class="info">UNIFACS - Universidade Salvador | <time datetime="2024-02">fev. de 2024</time> - <time datetime="2027-12">dez. de 2027</time></p>
                 <p>Durante o curso, estou desenvolvendo conhecimentos em programação, desenvolvimento de sistemas, estruturas de dados, banco de dados e engenharia de software. Também tenho contato com diferentes linguagens e tecnologias, como Java, Python, HTML, CSS e JavaScript. Ao longo da graduação, venho aplicando esses conhecimentos em projetos acadêmicos e pessoais, trabalhando na criação de aplicações, na resolução de problemas e no desenvolvimento de soluções que unem teoria e prática.</p>
             </div>
         </div>
     </section>
-    <section id="Certificados">
+    <section id="certificados">
         <h2>Certificados</h2>
         <div class="certificados-container">
             <div class="certificado">
                 <h3>Blip - Lógica de Programação</h3>
-                <h4>DIO | 2026</h4>
+                <p class="info">DIO | <time datetime="2026">2026</time></p>
             </div>
             <div class="certificado">
                 <h3>Endpoint Security</h3>
-                <h4>Cisco Networking Academy | 2024</h4>
+                <p class="info">Cisco Networking Academy | <time datetime="2024">2024</time></p>
             </div>
             <div class="certificado">
                 <h3>Cyber Threat Management</h3>
-                <h4>Cisco Networking Academy | 2024</h4>
+                <p class="info">Cisco Networking Academy | <time datetime="2024">2024</time></p>
             </div>
         </div>
     </section>
+</main>
+<footer>
     <section id="contato">
         <h2>Contato</h2>
         <p>Entre em contato comigo através das redes sociais.</p>
         <div class="contato-container">
             <a href="https://www.linkedin.com/in/davivfalcao/" target="_blank" rel="noopener noreferrer">
                 <i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-            <a href="https://github.com/davivfalcao" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/devdavifalcao" target="_blank" rel="noopener noreferrer">
                 <i class="fa-brands fa-github"></i> GitHub</a>
             <a href="mailto:davivfalcao@hotmail.com">
                 <i class="fa-solid fa-envelope"></i> Email</a>
         </div>
     </section>
+</footer>
 </body>
 </html>
